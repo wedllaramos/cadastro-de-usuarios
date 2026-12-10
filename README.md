@@ -64,7 +64,7 @@ src/
 └── routes.jsx       # Definição das rotas
 ```
 
-📸 Preview
+## 📸 Preview
 <p align="center">
 <img width="420px" alt="Tela 1" src="https://github.com/user-attachments/assets/1e6c64fa-2dde-433b-bcf4-6ac1c88fd600" />
 <img width="420px" alt="Tela 2" src="https://github.com/user-attachments/assets/c603de45-e9e2-4ca4-aa57-092c8786e2e5" />
