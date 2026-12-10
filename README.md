@@ -62,6 +62,7 @@ src/
 ├── styles/          # Estilos globais (GlobalStyles.js)
 ├── main.jsx         # Ponto de entrada da aplicação
 └── routes.jsx       # Definição das rotas
+```
 
 📸 Preview
 <p align="center">
